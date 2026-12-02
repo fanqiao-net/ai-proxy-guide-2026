@@ -1,6 +1,6 @@
 # Claude Code / Cursor / ChatGPT / Gemini 代理报错完整排查手册（2026）
 
-> 配套零依赖终端自检工具：[`fanqiao-net/ai-ip-check`](https://github.com/fanqiao-net/ai-ip-check) ｜ 客户端分流规则仓库：[`fanqiao-net/fanqiao-rules`](https://github.com/fanqiao-net/fanqiao-rules)
+> 配套零依赖终端自检工具：[`fanqiao-net/ai-ip-check`](https://github.com/fanqiao-net/ai-ip-check) ｜ 浏览器在线版：[`fanqiao.net/ip-check`](https://fanqiao.net/ip-check?utm_source=gh-guide) ｜ 客户端分流规则仓库：[`fanqiao-net/fanqiao-rules`](https://github.com/fanqiao-net/fanqiao-rules)
 
 ## 一、常见英文报错与根因速查表
 
@@ -50,15 +50,16 @@ claude mcp add ai-ip-check -- npx -y ai-ip-check@latest --mcp
 
 当输出同时显示 `Claude Web ✓`、`Claude Code API ✓`、`ChatGPT ✓`、`Gemini API ✓`、`Cursor ✓`，且默认出口不再是 `[CN]` 或 `[HK]`，即说明终端环境与分流规则均已就绪。
 
-## 五、延伸教程（官网共 60 篇完整图文）
+## 五、延伸教程（官网共 61 篇完整图文）
 
-- [Claude Code Max ($100/$200) 防封号与 MCP 远程工具分流配置指南](https://fanqiao.net/guide/claude-code-max-mcp-proxy)
-- [美区 Apple ID 礼品卡内购 ChatGPT Plus / Claude Pro 支付失败修复](https://fanqiao.net/guide/chatgpt-plus-apple-giftcard-declined-fix)
-- [ChatGPT Plus 与 Claude Pro 国内美区 Apple ID 礼品卡安全订阅防封号](https://fanqiao.net/guide/chatgpt-plus-claude-pro-subscribe)
-- [Google AI Studio / NotebookLM / Antigravity 地区不支持（Available Regions）修复](https://fanqiao.net/guide/google-ai-studio-notebooklm-fix)
-- [公司内网 / 校园网与 Clash Verge Rev 共存分流指南（OA 内网不断网）](https://fanqiao.net/guide/corporate-campus-lan-split-routing)
-- [AI 常见英文报错代码速查修复表（官网完整版）](https://fanqiao.net/guide/ai-error-codes-fix)
-- [Cursor / Windsurf HTTP/2 断流修复教程](https://fanqiao.net/guide/cursor-windsurf-http2-fix)
-- [AI 编程与终端 TUN 模式配置指南](https://fanqiao.net/guide/ai-coding)
-- [DNS 泄露与 WebRTC 防风控排查（Fake-IP）](https://fanqiao.net/guide/dns-webrtc-leak)
-- [OpenAI / Claude / Gemini 本地 API 与 Docker 容器代理](https://fanqiao.net/guide/api-proxy-dev)
+- [浏览器在线版 AI 出口纯净度（ASN）与 WebRTC 泄露自检工具](https://fanqiao.net/ip-check?utm_source=gh-guide)
+- [Claude Code Max ($100/$200) 防封号与 MCP 远程工具分流配置指南](https://fanqiao.net/guide/claude-code-max-mcp-proxy?utm_source=gh-guide)
+- [美区 Apple ID 礼品卡内购 ChatGPT Plus / Claude Pro 支付失败修复](https://fanqiao.net/guide/chatgpt-plus-apple-giftcard-declined-fix?utm_source=gh-guide)
+- [ChatGPT Plus 与 Claude Pro 国内美区 Apple ID 礼品卡安全订阅防封号](https://fanqiao.net/guide/chatgpt-plus-claude-pro-subscribe?utm_source=gh-guide)
+- [Google AI Studio / NotebookLM / Antigravity 地区不支持（Available Regions）修复](https://fanqiao.net/guide/google-ai-studio-notebooklm-fix?utm_source=gh-guide)
+- [公司内网 / 校园网与 Clash Verge Rev 共存分流指南（OA 内网不断网）](https://fanqiao.net/guide/corporate-campus-lan-split-routing?utm_source=gh-guide)
+- [AI 常见英文报错代码速查修复表（官网完整版）](https://fanqiao.net/guide/ai-error-codes-fix?utm_source=gh-guide)
+- [Cursor / Windsurf HTTP/2 断流修复教程](https://fanqiao.net/guide/cursor-windsurf-http2-fix?utm_source=gh-guide)
+- [AI 编程与终端 TUN 模式配置指南](https://fanqiao.net/guide/ai-coding?utm_source=gh-guide)
+- [DNS 泄露与 WebRTC 防风控排查（Fake-IP）](https://fanqiao.net/guide/dns-webrtc-leak?utm_source=gh-guide)
+- [OpenAI / Claude / Gemini 本地 API 与 Docker 容器代理](https://fanqiao.net/guide/api-proxy-dev?utm_source=gh-guide)

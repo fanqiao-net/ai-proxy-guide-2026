@@ -1,7 +1,7 @@
 # 2026 AI 编程代理与主流机场选型实测手册
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Updated](https://img.shields.io/badge/Updated-2026--11-blue.svg)](#二2026-主流机场与-vpn-核心参数横向对比)
+[![Updated](https://img.shields.io/badge/Updated-2026--12-blue.svg)](#二2026-主流机场与-vpn-核心参数横向对比)
 
 面向开发者、AI 重度用户与 4K 流媒体用户的 **2026 跨境代理选型、协议对比、倍率避坑与报错排查开源手册**。聚焦解决以下四个高频痛点：
 
@@ -63,7 +63,9 @@ claude mcp add ai-ip-check -- npx -y ai-ip-check@latest --mcp
 | [`docs/airport-comparison-2026.md`](docs/airport-comparison-2026.md) | 20+ 主流机场与 VPN 详细横评、倍率账单实算、防跑路 7 项验收清单 | [2026 主流机场对比总表](https://fanqiao.net/compare) |
 | [`docs/claude-cursor-proxy-fix.md`](docs/claude-cursor-proxy-fix.md) | Claude Code Max / Cursor / Codex / Gemini / AI Studio 报错修复与 Plus/Pro 防封号订阅 | [AI 报错速查表](https://fanqiao.net/guide/ai-error-codes-fix) · [Claude Code Max 分流](https://fanqiao.net/guide/claude-code-max-mcp-proxy) · [Apple ID 内购修复](https://fanqiao.net/guide/chatgpt-plus-apple-giftcard-declined-fix) |
 | [`docs/payg-traffic-pack-guide.md`](docs/payg-traffic-pack-guide.md) | 魔戒 / 八戒 / 永久不限时流量包怎么选？直连 SS 与 VLESS REALITY 专线差异 | [按量付费不限时指南](https://fanqiao.net/guide/mojie-payg-alternatives) |
-| [`docs/emby-4k-streaming-guide.md`](docs/emby-4k-streaming-guide.md) | 送 Emby 的机场推荐与 4K 避坑：1x 倍率、Apple TV + Infuse 8 零缓冲与防送中 | [送 Emby 机场横评](https://fanqiao.net/guide/emby-airport-comparison-2026) · [Apple TV + Infuse 8](https://fanqiao.net/guide/apple-tv-infuse-4k-emby) · [帆桥影院](https://fanqiao.net/cinema) |
+| [`docs/emby-4k-streaming-guide.md`](docs/emby-4k-streaming-guide.md) | 送 Emby 的机场推荐与 4K 避坑：1x 倍率、Apple TV + Infuse 8 零缓冲与防送中 | [送 Emby 机场横评](https://fanqiao.net/guide/emby-airport-comparison-2026?utm_source=gh-guide) · [Apple TV + Infuse 8](https://fanqiao.net/guide/apple-tv-infuse-4k-emby?utm_source=gh-guide) · [帆桥影院](https://fanqiao.net/cinema?utm_source=gh-guide) |
+| [`docs/ios-shadowrocket-singbox-guide.md`](docs/ios-shadowrocket-singbox-guide.md) | iPhone / iPad / Apple TV 选型：`$2.99` 小火箭 vs `$0` 免费 `sing-box VT`、免绑卡美区 ID 邮编表 | [小火箭购买指南](https://fanqiao.net/guide/shadowrocket-buy?utm_source=gh-guide) · [免费 sing-box 教程](https://fanqiao.net/guide/sing-box?utm_source=gh-guide) · [在线 IP/WebRTC 检测](https://fanqiao.net/ip-check?utm_source=gh-guide) |
+| [`benchmark-2026.json`](benchmark-2026.json) | CC-BY-4.0 机器可读 2026 机场梯队与真实 1x 单价快照（实时接口：`fanqiao.net/compare.json`） | [实时 JSON 数据集](https://fanqiao.net/compare.json) · [Agent Search API](https://fanqiao.net/.well-known/search?q=Claude+Code) |
 
 ---
 
