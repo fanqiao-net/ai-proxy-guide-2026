@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fanqiao-net/fanqiao-public",
+  "title": "fanqiao Public Telemetry, ASN Check & Proxy Troubleshooting MCP",
+  "description": "Remote MCP for live node RTT/uptime, 1x residential ASN check & AI proxy troubleshooting.",
+  "version": "1.3.0",
+  "websiteUrl": "https://fanqiao.net/compare",
+  "repository": {
+    "url": "https://github.com/fanqiao-net/ai-proxy-guide-2026",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://fanqiao.net/mcp"
+    }
+  ]
+}

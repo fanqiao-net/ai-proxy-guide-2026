@@ -1,0 +1,36 @@
+name: Publish Remote MCP Server to Official Registry
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "server.json"
+      - ".github/workflows/mcp-registry.yml"
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish-mcp:
+    name: Validate & Publish io.github.fanqiao-net/fanqiao-public (OIDC)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate & Publish server.json to Official MCP Registry
+        run: |
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar -xz mcp-publisher
+          ./mcp-publisher validate server.json
+          VER=$(python3 -c "import json; print(json.load(open('server.json'))['version'])")
+          MCP_VER=$(curl -fsSL "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.fanqiao-net%2Ffanqiao-public/versions/latest" | python3 -c "import json,sys; print(json.load(sys.stdin).get('server',{}).get('version',''))" || true)
+          if [ "$MCP_VER" = "$VER" ]; then
+            echo "MCP Registry already has io.github.fanqiao-net/fanqiao-public@${VER}, skipping."
+          else
+            ./mcp-publisher login github-oidc
+            ./mcp-publisher publish server.json
+          fi
