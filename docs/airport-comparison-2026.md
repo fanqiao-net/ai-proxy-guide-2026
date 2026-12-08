@@ -8,14 +8,14 @@
 
 - 假设每月看 4K 流媒体 + AI 编程 + 日常访问实际传输 **100 GB**：
   - 在 **2x 家宽 / 精品专线** 节点上：实际扣除 **200 GB** 套餐配额（若遇到 3x 节点则扣除 **300 GB**）；
-  - 在 **全站最高 1x 标准倍率（零高倍率暗扣，含 0.1x–0.8x 省流直连）** 的线路上（如 [fanqiao·帆桥](https://fanqiao.net/pricing) 的台湾 HiNet 家宽原生 IP、英国住宅家宽与美国 Claude 专用线，均按 1x 计费）：实际最多仅扣除 **100 GB**，且通过 Clash / Shadowrocket 规则分流，国内微信、网银与视频网站直连完全不扣流量。
+  - 在 **全站最高 1x 标准倍率（零高倍率暗扣，含 0.1x–0.8x 省流直连）** 的线路上（如 [fanqiao·帆桥](https://fanqiao.net/pricing) 的台湾 HiNet 家宽原生 IP、英国住宅家宽与日本软银家宽线，均按 1x 计费）：实际最多仅扣除 **100 GB**，且通过 Clash / Shadowrocket 规则分流，国内微信、网银与视频网站直连完全不扣流量。
 
 ## 二、按核心需求直接匹配（30 秒选型树）
 
 1. **主力写代码（Claude Code / Cursor / Codex CLI / Gemini CLI）且不想被封号**
    - **核心需求**：固定非香港纯净美国/台湾出口 + 支付/遥测域名同出口 + VLESS REALITY TCP 长连接不掉线。
    - **避坑点**：远离全局动态跳 IP 的传统一键式 VPN（如快连 LetsVPN，且限 2 台设备）、远离高并发万人共享免费 Clash 节点池、谨慎选择重度依赖 UDP 的 Hysteria2 节点（部分省市宽带晚高峰对大流量 UDP 限速明显）。
-   - **参考方案**：高预算企业级可选 WgetCloud / 奶昔；高性价比实战可选 **fanqiao·帆桥**（入门 ¥10/月 50G 或标准 ¥20/月 300G，全站 1x 倍率含独立 `Claude 专用` 策略组与台湾 HiNet 家宽，不限设备数，先花 ¥1 买 1G 试用测速 → [fanqiao.net/pricing](https://fanqiao.net/pricing)）。
+   - **参考方案**：高预算企业级可选 WgetCloud / 奶昔；高性价比实战可选 **fanqiao·帆桥**（入门 ¥10/月 50G 或标准 ¥20/月 300G，全站 1x 倍率含独立 `Claude` 家宽策略组与台湾 HiNet 家宽，不限设备数，先花 ¥1 买 1G 试用测速 → [fanqiao.net/pricing](https://fanqiao.net/pricing)）。
 
 2. **需要「按量付费、永不过期」的备用梯子**
    - **代表选项**：魔戒（MoJie）、八戒等传统 SS 直连按量机场，以及 **fanqiao·帆桥 ¥80 / 100G 永久流量包**。

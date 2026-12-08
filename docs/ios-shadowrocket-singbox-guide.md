@@ -28,5 +28,5 @@
 ## 3. 导入后 3 秒验证分流与防泄漏
 
 连接成功后，打开零登录在线检测工具 **[fanqiao.net/ip-check](https://fanqiao.net/ip-check?utm_source=gh-guide)**（或在电脑终端运行 `npx --yes ai-ip-check@latest`），确认：
-- HTTP 出口已切换至非香港/非大陆地区（推荐 `AS3462` 台湾中华电信 HiNet 原生家宽或美国 `Claude 专用` 1x 节点）；
+- HTTP 出口已切换至非香港/非大陆地区（推荐 `AS3462` 台湾中华电信 HiNet 原生家宽或 1x 日本软银家宽节点）；
 - 浏览器 WebRTC UDP 候选未漏出国内真实宽带 IP。

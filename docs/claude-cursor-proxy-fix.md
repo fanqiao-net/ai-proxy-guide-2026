@@ -38,7 +38,7 @@
 - `statsigapi.net` / `sentry.io`
 - `challenges.cloudflare.com`
 
-当主会话来自美国 IP，而风控/支付遥测来自另一个国家 IP 时，Anthropic 风控系统会直接判定高风险异常会话。解决方法是使用已内联关联域名的策略组规则（见 [`fanqiao-net/fanqiao-rules`](https://github.com/fanqiao-net/fanqiao-rules)），并将 `Claude 专用` 策略组与日常自动测速池彻底隔离。
+当主会话来自美国 IP，而风控/支付遥测来自另一个国家 IP 时，Anthropic 风控系统会直接判定高风险异常会话。解决方法是使用已内联关联域名的策略组规则（见 [`fanqiao-net/fanqiao-rules`](https://github.com/fanqiao-net/fanqiao-rules)），并将 `Claude` 家宽策略组与日常自动测速池彻底隔离。
 
 ## 四、3 秒验证是否修复成功
 

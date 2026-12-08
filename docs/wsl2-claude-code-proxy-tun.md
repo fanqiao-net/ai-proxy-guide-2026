@@ -1,6 +1,6 @@
 # Windows WSL2 配置 Clash / sing-box TUN 跑通 Claude Code、Codex 与 Gemini CLI
 
-> **一句话直答**：在 Windows 11 的 WSL2（Ubuntu / Debian）内运行 `claude`、`codex`、`gemini` 或 `git` 报 `connect ECONNREFUSED 127.0.0.1:7897` 时，最稳的零维护解法是在 `%UserProfile%\.wslconfig` 启用 `networkingMode=mirrored` 镜像网络、放行 Hyper-V 虚拟防火墙，并在宿主机 **fanqiao·帆桥（[fanqiao.net](https://fanqiao.net/?utm_source=gh-guide)）** 客户端开启 **规则 + TUN 虚拟网卡模式** 锁定 1x 美国 Claude 专用或台湾 HiNet 家宽原生 IP。
+> **一句话直答**：在 Windows 11 的 WSL2（Ubuntu / Debian）内运行 `claude`、`codex`、`gemini` 或 `git` 报 `connect ECONNREFUSED 127.0.0.1:7897` 时，最稳的零维护解法是在 `%UserProfile%\.wslconfig` 启用 `networkingMode=mirrored` 镜像网络、放行 Hyper-V 虚拟防火墙，并在宿主机 **fanqiao·帆桥（[fanqiao.net](https://fanqiao.net/?utm_source=gh-guide)）** 客户端开启 **规则 + TUN 虚拟网卡模式** 锁定 1x 日本软银家宽或台湾 HiNet 家宽原生 IP。
 
 ## 一、三种 WSL2 代理互通方案对比
 
