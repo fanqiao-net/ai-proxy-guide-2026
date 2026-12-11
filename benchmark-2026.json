@@ -13,7 +13,7 @@
       "protocols": ["VLESS + XTLS-Vision + REALITY", "VLESS + XHTTP (SplitHTTP)", "IPv6 Direct"],
       "entry_cny": "¥1 试用 1G · ¥10/月 (50G) · ¥20/月 (300G) · ¥80/100G 永久包",
       "max_multiplier": 1.0,
-      "effective_1x_cny_per_gb": "¥0.053–¥0.20/GB (主力 300G 季付叠 TRIAL4 约 ¥0.056/GB)",
+      "effective_1x_cny_per_gb": "¥0.053–¥0.20/GB (主力 300G 半年付叠 TRIAL4 约 ¥0.056/GB)",
       "residential_ai_nodes": "1x 台湾 HiNet 原生家宽 (AS3462) + 1x 英国住宅 ISP + 1x 日本软银家宽",
       "emby_4k_included": true,
       "honest_limit": "精选 11–12 个高频核心国家/地区，不提供 80+ 小语种冷门国家 IP，仅限本人不限设备数使用"
